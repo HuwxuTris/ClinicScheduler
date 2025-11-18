@@ -1,0 +1,15 @@
+-- Flyway migration V1: initial schema (MySQL)
+-- Mục tiêu: tạo các bảng nền tảng cho MVP
+-- Lưu ý: dùng InnoDB, charset utf8mb4
+-- Bạn sẽ điền chi tiết bảng theo docs/db-schema.md ở bước kế tiếp
+
+-- Ví dụ cấu hình chung (thay bằng DDL thực tế ở bước thiết kế DB):
+-- CREATE TABLE users (
+--   id CHAR(36) PRIMARY KEY,
+--   email VARCHAR(255) NOT NULL UNIQUE,
+--   password_hash VARCHAR(255) NOT NULL,
+--   role VARCHAR(32) NOT NULL,
+--   enabled BOOLEAN NOT NULL DEFAULT TRUE,
+--   created_at DATETIME NOT NULL,
+--   updated_at DATETIME NOT NULL
+-- ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
